@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water Advisory – Andhra Pradesh cities | నీటి సలహా</title>
+<meta name="description" content="City-wise water supply outlook for Andhra Pradesh, in English and Telugu. Prototype estimates, not an official notice.">
+<style>
+:root{--bg:#f4f7fb;--p:#fff;--b:#cfd8e6;--t:#0e1a2b;--m:#4a5d7c;--link:#0b5cc4;--ok:#0b7a4b;--watch:#8a5a00;--high:#b34700;--crit:#b3151f}
+@media(prefers-color-scheme:dark){:root{--bg:#0a1220;--p:#101b2e;--b:#2b3d5c;--t:#e6edf7;--m:#a3b5cf;--link:#7ab8ff;--ok:#4fd6a0;--watch:#f2c04a;--high:#f59a5a;--crit:#ff7b7b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:16px/1.55 "Noto Sans","Noto Sans Telugu","Nirmala UI",system-ui,sans-serif;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+a{color:var(--link)}.skip{position:absolute;left:-9999px}.skip:focus{left:8px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:9}
+header,main,footer{max-width:960px;margin:0 auto;padding:14px 16px}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+h1{font-size:1.45rem;margin:0}h2{font-size:1.1rem;margin:22px 0 8px}.sub{color:var(--m);font-size:.9rem}
+.lang button{font:inherit;background:var(--p);color:var(--t);border:1px solid var(--b);padding:7px 14px;cursor:pointer}.lang button:first-child{border-radius:8px 0 0 8px}.lang button:last-child{border-radius:0 8px 8px 0}
+.lang button[aria-pressed="true"]{background:var(--link);color:#fff;border-color:var(--link)}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.note{background:var(--p);border:1px solid var(--b);border-left:5px solid var(--watch);border-radius:8px;padding:10px 14px;margin:8px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.card{background:var(--p);border:1px solid var(--b);border-radius:10px;padding:14px;border-top:6px solid var(--m)}
+.card.NORMAL{border-top-color:var(--ok)}.card.WATCH{border-top-color:var(--watch)}.card.HIGH-RISK{border-top-color:var(--high)}.card.CRITICAL{border-top-color:var(--crit)}
+.card h3{margin:0 0 4px;font-size:1.05rem}.badge{display:inline-block;font-weight:700;font-size:.85rem;padding:2px 10px;border-radius:999px;border:2px solid currentColor}
+.NORMAL .badge{color:var(--ok)}.WATCH .badge{color:var(--watch)}.HIGH-RISK .badge{color:var(--high)}.CRITICAL .badge{color:var(--crit)}
+.kv{display:flex;justify-content:space-between;gap:10px;font-size:.92rem;margin-top:6px}.kv span:first-child{color:var(--m)}
+ul.tips{padding-left:20px}footer{font-size:.85rem;color:var(--m)}
+[data-l]{display:none}html[lang="en"] [data-l="en"],html[lang="te"] [data-l="te"]{display:revert}
+</style>
+</head>
+<body>
+<a class="skip" href="#main"><span data-l="en">Skip to main content</span><span data-l="te">ప్రధాన విషయానికి వెళ్ళండి</span></a>
+<header>
+  <div><h1><span data-l="en">Water Advisory – Andhra Pradesh cities</span><span data-l="te">నీటి సలహా – ఆంధ్రప్రదేశ్ నగరాలు</span></h1>
+  <div class="sub"><span data-l="en">City-wise water supply outlook (estimate)</span><span data-l="te">నగరాల వారీగా నీటి సరఫరా అంచనా</span></div></div>
+  <div class="lang" role="group" aria-label="Language / భాష"><button type="button" id="b-en" aria-pressed="true" lang="en">English</button><button type="button" id="b-te" aria-pressed="false" lang="te">తెలుగు</button></div>
+</header>
+<main id="main" tabindex="-1">
+  <div class="note" role="note">
+    <span data-l="en"><b>Prototype estimate.</b> These figures come from a decision-support model, not from an official notice of the Government of Andhra Pradesh. For official instructions contact your city's water supply department.</span>
+    <span data-l="te"><b>నమూనా అంచనా.</b> ఈ వివరాలు నిర్ణయ సహాయక నమూనా నుండి వచ్చినవి; ఇది ఆంధ్రప్రదేశ్ ప్రభుత్వ అధికారిక ప్రకటన కాదు. అధికారిక సూచనల కోసం మీ నగర నీటి సరఫరా విభాగాన్ని సంప్రదించండి.</span>
+  </div>
+  <p class="sub" id="upd" role="status" aria-live="polite"></p>
+  <ul class="grid" id="grid" aria-live="polite"></ul>
+  <h2><span data-l="en">What the levels mean</span><span data-l="te">స్థాయిల అర్థం</span></h2>
+  <ul class="tips">
+    <li><b data-l="en">Normal</b><b data-l="te">సాధారణం</b> – <span data-l="en">no shortfall expected for at least 60 days.</span><span data-l="te">కనీసం 60 రోజులు కొరత అంచనా లేదు.</span></li>
+    <li><b data-l="en">Watch</b><b data-l="te">జాగ్రత్త</b> – <span data-l="en">a shortfall may occur in 30–59 days.</span><span data-l="te">30–59 రోజుల్లో కొరత రావచ్చు.</span></li>
+    <li><b data-l="en">High risk</b><b data-l="te">అధిక ప్రమాదం</b> – <span data-l="en">a shortfall may occur in 14–29 days.</span><span data-l="te">14–29 రోజుల్లో కొరత రావచ్చు.</span></li>
+    <li><b data-l="en">Critical</b><b data-l="te">తీవ్రం</b> – <span data-l="en">a shortfall may occur within 14 days.</span><span data-l="te">14 రోజుల్లోపు కొరత రావచ్చు.</span></li>
+  </ul>
+  <h2><span data-l="en">Everyday ways to save water</span><span data-l="te">నీటిని ఆదా చేసే సులభ మార్గాలు</span></h2>
+  <ul class="tips">
+    <li><span data-l="en">Fix dripping taps and report pipe leaks to the water department.</span><span data-l="te">కారుతున్న కుళాయిలను సరిచేయండి; పైపు లీకులను నీటి సరఫరా విభాగానికి తెలియజేయండి.</span></li>
+    <li><span data-l="en">Do not use drinking water to wash vehicles or yards.</span><span data-l="te">వాహనాలు, ఆవరణలు కడగడానికి తాగునీటిని వాడకండి.</span></li>
+    <li><span data-l="en">Store drinking water safely when a Watch or higher level is shown.</span><span data-l="te">“జాగ్రత్త” లేదా అంతకంటే పై స్థాయి ఉన్నప్పుడు తాగునీటిని సురక్షితంగా నిల్వ చేసుకోండి.</span></li>
+  </ul>
+</main>
+<footer>
+  <a href="/api/cap/active"><span data-l="en">Alert feed (CAP)</span><span data-l="te">హెచ్చరికల ఫీడ్ (CAP)</span></a> ·
+  <a href="/api/export/cities.csv"><span data-l="en">Open data (CSV)</span><span data-l="te">ఓపెన్ డేటా (CSV)</span></a> ·
+  <a href="/legal.html#accessibility"><span data-l="en">Accessibility</span><span data-l="te">అందుబాటు</span></a> ·
+  <a href="/legal.html#privacy"><span data-l="en">Privacy</span><span data-l="te">గోప్యత</span></a> ·
+  <a href="/"><span data-l="en">Staff dashboard</span><span data-l="te">సిబ్బంది డాష్‌బోర్డ్</span></a>
+</footer>
+<script>
+const T={
+ en:{NORMAL:"Normal","WATCH":"Watch","HIGH RISK":"High risk",CRITICAL:"Critical",
+  adv:{NORMAL:"Water supply is expected to remain adequate. Please avoid wastage.",WATCH:"Reserves are falling. Use water carefully and report leaks.",
+   "HIGH RISK":"A shortage is possible. Cut non-essential use and store drinking water.",CRITICAL:"A serious shortage is projected. Follow announcements from the authorities and use water for drinking and cooking only."},
+  res:"Storage level",hz:"Projected shortfall in",days:"days",none:"No shortfall projected within 120 days",asof:"Level data as of",est:"estimated level",upd:"Last updated",fail:"Could not load the advisory. Please try again later."},
+ te:{NORMAL:"సాధారణం","WATCH":"జాగ్రత్త","HIGH RISK":"అధిక ప్రమాదం",CRITICAL:"తీవ్రం",
+  adv:{NORMAL:"నీటి సరఫరా సరిపడా ఉంటుందని అంచనా. నీటిని వృథా చేయకండి.",WATCH:"నీటి నిల్వలు తగ్గుతున్నాయి. నీటిని పొదుపుగా వాడండి; లీకులను తెలియజేయండి.",
+   "HIGH RISK":"నీటి కొరత రావచ్చు. అనవసర వినియోగాన్ని తగ్గించండి; తాగునీటిని నిల్వ చేసుకోండి.",CRITICAL:"తీవ్రమైన నీటి కొరత అంచనా. అధికారుల ప్రకటనలను అనుసరించండి; తాగడానికి, వంటకు మాత్రమే నీటిని వాడండి."},
+  res:"నిల్వ స్థాయి",hz:"కొరత అంచనా",days:"రోజుల్లో",none:"120 రోజుల్లో కొరత అంచనా లేదు",asof:"నిల్వ వివరాల తేదీ",est:"అంచనా స్థాయి",upd:"చివరిగా నవీకరించినది",fail:"సలహాను లోడ్ చేయలేకపోయాము. దయచేసి తర్వాత ప్రయత్నించండి."}};
+let L=(localStorage.getItem('aq_lang')||((navigator.language||'').startsWith('te')?'te':'en')),DATA=null;
+function esc(x){return String(x==null?'':x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function setLang(l){L=l;try{localStorage.setItem('aq_lang',l)}catch(e){}document.documentElement.lang=l;document.getElementById('b-en').setAttribute('aria-pressed',l==='en');document.getElementById('b-te').setAttribute('aria-pressed',l==='te');draw()}
+function draw(){const t=T[L],g=document.getElementById('grid'),u=document.getElementById('upd');
+ if(!DATA){g.innerHTML='';u.textContent=t.fail;return}
+ u.textContent=t.upd+': '+new Date(DATA.generated).toLocaleString(L==='te'?'te-IN':'en-IN');
+ g.innerHTML=DATA.cities.map(c=>{const s=c.status,cls=s.replace(' ','-');
+  return `<li class="card ${esc(cls)}"><h3>${esc(c.name)}</h3><span class="badge">${esc(t[s]||s)}</span>
+  <p style="margin:8px 0 4px">${esc(t.adv[s]||'')}</p>
+  <div class="kv"><span>${esc(t.res)}</span><b>${esc(c.reserve_pct)}%</b></div>
+  <div class="kv"><span>${esc(t.hz)}</span><b>${c.horizon_days==null?esc(t.none):esc(c.horizon_days)+' '+esc(t.days)}</b></div>
+  <div class="sub" style="margin-top:6px">${c.level_asof?esc(t.asof)+' '+esc(c.level_asof):esc(t.est)}</div></li>`}).join('')}
+async function load(){try{const r=await fetch('/api/public/advisory');if(!r.ok)throw 0;DATA=await r.json()}catch(e){DATA=null}draw()}
+document.getElementById('b-en').onclick=()=>setLang('en');document.getElementById('b-te').onclick=()=>setLang('te');
+setLang(L);load();setInterval(load,300000);
+</script>
+</body>
+</html>

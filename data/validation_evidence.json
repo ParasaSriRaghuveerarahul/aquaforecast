@@ -1,0 +1,10 @@
+{
+  "rule": "A city model counts as VALIDATED only if, on real out-of-sample history for that same city, it beats the best simple baseline with a 95% interval that excludes zero, on at least 8 independent observations. Until then every output is indicative.",
+  "min_independent_observations": 8,
+  "validated_cities": {},
+  "events": [
+    {"name": "Chennai six-lake depletion, Dec 2025 to Jul 2026", "points": 3, "uncalibrated_error_pts": 48.9, "one_fitted_term_error_pts": {"in_sample": 2.1, "leave_one_out": 4.5}, "straight_line_beats_uncalibrated_model": true},
+    {"name": "Mumbai seven-lake depletion, 2026", "points": null, "fitted_term_transfer_error_pts": 73.6, "straight_line_beats_uncalibrated_model": true}
+  ],
+  "source": "README v8.0 validation notes and the Validation tab baseline check; no Andhra Pradesh city has real out-of-sample history in this project yet"
+}

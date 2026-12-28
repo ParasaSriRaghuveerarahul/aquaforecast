@@ -1,0 +1,282 @@
+{
+ "vsk": {
+  "name": "Visakhapatnam",
+  "state": "Andhra Pradesh",
+  "lat": 17.79,
+  "lon": 83.33,
+  "pop_m": 2.3,
+  "D": 395,
+  "S": 193,
+  "C": 228530,
+  "fl": 0.15,
+  "snap": 0.937,
+  "rN": 0.85,
+  "src": "Raiwada + Thatipudi + Mehadrigedda reservoirs (APWRIMS daily levels, 28 Nov 2026: 7.59 of 8.10 TMC = 93.7%); demand 87 MGD; earlier press-report capacities matched these three (about 8.07 TMC)",
+  "status": {
+   "storage": "OFFICIAL (APWRIMS daily, 28 Nov 2026)",
+   "demand": "ESTIMATED",
+   "supply": "MODELED"
+  },
+  "wards": 120
+ },
+ "vjw": {
+  "name": "Vijayawada",
+  "state": "Andhra Pradesh",
+  "lat": 16.5062,
+  "lon": 80.648,
+  "pop_m": 1.5,
+  "D": 200,
+  "S": 150,
+  "C": 86930,
+  "fl": 0.15,
+  "snap": 0.6,
+  "rN": 0.9,
+  "src": "Prakasam Barrage capacity 3.07 TMC (press reports); run-of-river, fed from Pulichintala/Nagarjuna Sagar. Demand (~135 LPCD x population) and current level are assumptions",
+  "status": {
+   "storage": "OFFICIAL capacity (reported); level ESTIMATED",
+   "demand": "ESTIMATED",
+   "supply": "MODELED"
+  },
+  "wards": 86
+ },
+ "kak": {
+  "name": "Kakinada",
+  "state": "Andhra Pradesh",
+  "lat": 17.03,
+  "lon": 82.23,
+  "pop_m": 0.45,
+  "D": 60,
+  "S": 22,
+  "C": 14000,
+  "fl": 0.15,
+  "snap": 0.6,
+  "rN": 0.8,
+  "src": "Godavari delta canals (Samalkot/Kakinada) and Yeleru system; no dedicated reservoir, so storage pool, supply and level are modelling assumptions; 108-135 LPCD municipal plan",
+  "status": {
+   "storage": "ESTIMATED (assumed pool)",
+   "demand": "ESTIMATED",
+   "supply": "MODELED"
+  },
+  "wards": 50
+ },
+ "rjy": {
+  "name": "Rajahmundry",
+  "state": "Andhra Pradesh",
+  "lat": 17.0005,
+  "lon": 81.804,
+  "pop_m": 0.35,
+  "D": 55,
+  "S": 40,
+  "C": 8000,
+  "fl": 0.15,
+  "snap": 0.6,
+  "rN": 0.9,
+  "src": "Godavari at the Dowleswaram barrage; storage pool, level, demand (about 135 LPCD x population), supply and zones are assumptions to be replaced with Rajamahendravaram Municipal Corporation data",
+  "status": {
+   "storage": "ESTIMATED",
+   "demand": "ESTIMATED",
+   "supply": "MODELED"
+  },
+  "wards": 72
+ },
+ "amr": {
+  "name": "Amaravati",
+  "state": "Andhra Pradesh",
+  "lat": 16.52,
+  "lon": 80.51,
+  "pop_m": 0.25,
+  "D": 33,
+  "S": 25,
+  "C": 9000,
+  "fl": 0.15,
+  "snap": 0.6,
+  "rN": 0.9,
+  "src": "Capital region on the Krishna (early build-up); pool, level, demand, supply and zones are assumptions to be replaced with APCRDA and Municipal Administration data",
+  "status": {
+   "storage": "ESTIMATED",
+   "demand": "ESTIMATED",
+   "supply": "MODELED"
+  },
+  "wards": 16
+ },
+ "gnt": {
+  "name": "Guntur",
+  "state": "Andhra Pradesh",
+  "lat": 16.3067,
+  "lon": 80.4365,
+  "pop_m": 0.75,
+  "D": 105,
+  "S": 70,
+  "C": 12000,
+  "fl": 0.15,
+  "snap": 0.6,
+  "rN": 0.9,
+  "src": "Krishna system through canals and local tanks; pool, level, demand (about 135 LPCD x population), supply and zones are assumptions to be replaced with Guntur Municipal Corporation data",
+  "status": {
+   "storage": "ESTIMATED",
+   "demand": "ESTIMATED",
+   "supply": "MODELED"
+  },
+  "wards": 76
+ },
+ "nlr": {
+  "name": "Nellore",
+  "state": "Andhra Pradesh",
+  "lat": 14.4426,
+  "lon": 79.9865,
+  "pop_m": 0.6,
+  "D": 82,
+  "S": 52,
+  "C": 10000,
+  "fl": 0.15,
+  "snap": 0.254,
+  "rN": 0.85,
+  "src": "Pennar with Somasila and Kandaleru support; pool, level, demand (about 135 LPCD x population), supply and zones are assumptions to be replaced with Nellore Municipal Corporation data. Level proxy: Somasila 19.81 of 78.00 TMC = 25.4% (APWRIMS daily, 28 Nov 2026).",
+  "status": {
+   "storage": "OFFICIAL level (Somasila only, APWRIMS 28 Nov 2026); pool ESTIMATED",
+   "demand": "ESTIMATED",
+   "supply": "MODELED"
+  },
+  "wards": 72
+ },
+ "tpt": {
+  "name": "Tirupati",
+  "state": "Andhra Pradesh",
+  "lat": 13.6288,
+  "lon": 79.4192,
+  "pop_m": 0.33,
+  "D": 75,
+  "S": 48,
+  "C": 9000,
+  "fl": 0.15,
+  "snap": 0.55,
+  "rN": 0.8,
+  "src": "Kalyani Dam area and Telugu Ganga canals; demand includes an assumed pilgrim load; pool, level, supply and zones are assumptions to be replaced with Tirupati Municipal Corporation data",
+  "status": {
+   "storage": "ESTIMATED",
+   "demand": "ESTIMATED",
+   "supply": "MODELED"
+  }
+ },
+ "atp": {
+  "name": "Anantapur",
+  "state": "Andhra Pradesh",
+  "lat": 14.6819,
+  "lon": 77.6006,
+  "pop_m": 0.34,
+  "D": 46,
+  "S": 28,
+  "C": 6000,
+  "fl": 0.15,
+  "snap": 0.6,
+  "rN": 0.7,
+  "src": "Tungabhadra system and borewells in a low-rainfall setting; pool, level, demand, supply and zones are assumptions to be replaced with Anantapur Municipal Corporation data",
+  "status": {
+   "storage": "ESTIMATED",
+   "demand": "ESTIMATED",
+   "supply": "MODELED"
+  }
+ },
+ "hyd": {
+  "name": "Hyderabad",
+  "state": "Telangana",
+  "lat": 17.4,
+  "lon": 78.45,
+  "pop_m": 10,
+  "D": 2900,
+  "S": 2300,
+  "C": 194530,
+  "fl": 0.15,
+  "snap": 0.93,
+  "rN": 0.95,
+  "src": "Osman Sagar 3.90 + Himayat Sagar 2.97 TMC; HMWSSB supplies ~570 MGD mostly from Krishna, Godavari, Manjira. Demand and current level are estimates",
+  "status": {
+   "storage": "OFFICIAL capacity (reported); level ESTIMATED",
+   "demand": "ESTIMATED",
+   "supply": "MODELED"
+  },
+  "hidden": true
+ },
+ "maa": {
+  "name": "Chennai",
+  "state": "Tamil Nadu",
+  "lat": 13.03,
+  "lon": 80.2,
+  "pop_m": 9,
+  "D": 2232,
+  "S": 700,
+  "C": 374400,
+  "fl": 0.15,
+  "snap": 0.3577,
+  "rN": 0.85,
+  "src": "Chennai reservoir table (CMWSSB/Metrowater format), 10 Oct 2026: six sources 4,730 of 13,222 mcft = 35.77%; same day last year 9,363 mcft (70.8%). Earlier reports: 44.31% (undated, mid-2026), Dec 2025 92.8%. Demand 2,232 MLD",
+  "status": {
+   "storage": "OFFICIAL (reported table, 10 Oct 2026)",
+   "demand": "ESTIMATED",
+   "supply": "MODELED"
+  },
+  "hidden": true
+ },
+ "blr": {
+  "name": "Bengaluru",
+  "state": "Karnataka",
+  "lat": 12.97,
+  "lon": 77.6,
+  "pop_m": 13,
+  "D": 2632,
+  "S": 800,
+  "C": 679600,
+  "fl": 0.15,
+  "snap": 0.4095,
+  "rN": 0.8,
+  "src": "Cauvery allocation 24 TMC/yr (~1,460 MLD from KRS, 90 km away); demand ~2,632 MLD; groundwater ~800 MLD; 29% non-revenue water reported. Starting level 40.9% = KRS + Kabini combined (CWC weekly bulletin, 8 Oct 2026), a proxy for the allocation pool",
+  "status": {
+   "storage": "OFFICIAL (CWC 8 Oct 2026, KRS + Kabini proxy for allocation)",
+   "demand": "ESTIMATED",
+   "supply": "MODELED"
+  },
+  "hidden": true
+ },
+ "bom": {
+  "name": "Mumbai",
+  "state": "Maharashtra",
+  "lat": 19.08,
+  "lon": 72.89,
+  "pop_m": 12.5,
+  "D": 4500,
+  "S": 600,
+  "C": 1447363,
+  "fl": 0.0,
+  "snap": 0.9584,
+  "rN": 0.96,
+  "rC": 0.0868,
+  "ev": 0.25,
+  "src": "BMC bulletins, seven lakes 14,47,363 ML; 95.84% on 3 Oct 2026",
+  "status": {
+   "storage": "OFFICIAL (reported)",
+   "demand": "ESTIMATED",
+   "supply": "MODELED"
+  },
+  "hidden": true
+ },
+ "del": {
+  "name": "Delhi",
+  "state": "NCT of Delhi",
+  "lat": 28.6139,
+  "lon": 77.209,
+  "pop_m": 20,
+  "D": 5900,
+  "S": 4300,
+  "C": 100000,
+  "fl": 0.15,
+  "snap": 0.6,
+  "rN": 0.85,
+  "src": "Delhi Jal Board production reports: ~950 MGD (about 4,300 MLD) supplied, Yamuna/Ganga/groundwater; Wazirabad pond is small, so storage pool, demand (~1,300 MGD) and level are assumptions",
+  "status": {
+   "storage": "ESTIMATED (assumed pool)",
+   "demand": "ESTIMATED",
+   "supply": "OFFICIAL production (DJB, 2021 reports)"
+  },
+  "hidden": true
+ }
+}

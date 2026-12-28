@@ -1,0 +1,15 @@
+# Single-container deployment. SQLite lives on the named volume (/data) together with the daily backups.
+# (The PostGIS schema in database/schema.sql is the planned production store; the app does not use it yet.)
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    env_file: .env
+    environment:
+      AQUA_DB: /data/aqua.db
+      AQUA_BACKUP_DIR: /data/backups
+      AQUA_AUTH: enforced
+    volumes: ["aqua-data:/data"]
+    restart: unless-stopped
+volumes:
+  aqua-data:

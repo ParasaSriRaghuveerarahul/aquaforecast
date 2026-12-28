@@ -1,0 +1,11 @@
+{
+  "_note": "Source reservoirs behind each city's storage figure. Levels come from APWRIMS (Govt. of Andhra Pradesh) daily observations as republished page-by-page by ap-reservoirs.vercel.app (a third-party site; change `base` if you obtain an official endpoint). Composite city level = sum of storage / sum of capacity over the listed reservoirs. Cities not listed keep their estimated pool.",
+  "base": "https://ap-reservoirs.vercel.app/reservoirs/",
+  "cities": {
+    "vsk": [["raiwada-reservoir", "Raiwada"], ["thatipudi-reservoir", "Thatipudi"], ["mehadrigadd-reservoir", "Mehadrigedda"]],
+    "nlr": [["somasila-reservoir", "Somasila"]],
+    "vjw": [["prakasam-barrage", "Prakasam Barrage"]],
+    "tpt": [["kalyani-dam", "Kalyani Dam"]],
+    "atp": [["mid-pennar-reservoir", "Mid Pennar"], ["penna-ahobilam-balancing-reservoir", "Penna Ahobilam"]]
+  }
+}

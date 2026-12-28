@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-11-28",
+  "source": "APWRIMS daily observations (via ap-reservoirs.vercel.app), read 28 Nov 2026",
+  "reservoirs": [
+    {"city": "vsk", "slug": "raiwada-reservoir", "name": "Raiwada", "date": "2026-11-28", "cap_tmc": 3.60, "stor_tmc": 3.27},
+    {"city": "vsk", "slug": "thatipudi-reservoir", "name": "Thatipudi", "date": "2026-11-28", "cap_tmc": 3.33, "stor_tmc": 3.23},
+    {"city": "vsk", "slug": "mehadrigadd-reservoir", "name": "Mehadrigedda", "date": "2026-11-28", "cap_tmc": 1.17, "stor_tmc": 1.09},
+    {"city": "nlr", "slug": "somasila-reservoir", "name": "Somasila", "date": "2026-11-28", "cap_tmc": 78.00, "stor_tmc": 19.81}
+  ],
+  "context": {
+    "cwc_bulletin": "2026-11-26",
+    "cwc_source": "CWC weekly bulletin of 26 Nov 2026 as reported by Down To Earth on 27 Nov 2026 (secondary report, not the bulletin PDF)",
+    "india_178": {"stor_bcm": 111.209, "pct": 60.19, "prev_week_pct": 61.56, "capacity_bcm": 184.762, "normal_bcm": 140.770, "last_year_bcm": 162.688},
+    "south_50": {"stor_bcm": 20.964, "pct": 37.52, "prev_week_pct": 38.64, "last_year_pct": 85.69, "normal_pct": 71.94, "states": "Andhra Pradesh, Karnataka, Kerala, Tamil Nadu, Telangana"},
+    "srisailam": {"date": "2026-11-28", "stor_tmc": 43.82, "cap_tmc": 215.81, "pct": 20.3, "source": "APWRIMS via ap-reservoirs.vercel.app"}
+  }
+}
